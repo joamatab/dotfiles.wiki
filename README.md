@@ -1,4 +1,4 @@
-# Programs that I use
+# Programs 
 
 - [vim](vim)
 
