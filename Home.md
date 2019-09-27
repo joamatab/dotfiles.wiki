@@ -12,8 +12,8 @@ Frequent use:
 
 - fish: friendly interactive shell
 - vim: manage plugins with VimPlug
-- ranger: vim-inspired terminal-based file-browser. Written in python
-- lf: vim-inspired terminal-based file-browser. Written in go (faster)
+- [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
+- [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
 - kitty: GPU accelerated terminal
 - yabai: MacOS tiling manager.
 - sxhkd: change keyboard keys
