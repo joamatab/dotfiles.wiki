@@ -18,13 +18,15 @@ Frequent use:
 - yabai: MacOS tiling manager.
 - sxhkd: change keyboard keys
 - tmux: terminal multiplexer
+- pyflakes: syntax checker
+- pylintrc: python linter more strict than pyflakes
+- black: autoformatter
 
 some use:
 
 - gitignore: global system git ignore
 - ag ignore: ag is nicer than grep to search words
 - flake8: python linter
-- pylintrc: python linter more strict
 
 rare use:
 
