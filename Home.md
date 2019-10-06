@@ -44,6 +44,11 @@ Stopped using:
 
 - amethist: tiling manager for OS
 
+
+Other guides
+
+- [welcome to bay area](welcome-to-bay-area)
+
 References:
 
 - https://dotfiles.github.io/
