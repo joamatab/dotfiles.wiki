@@ -4,49 +4,71 @@
 
 Tiling manager:
 
-- [yabai (OsX)](yabai)
+- [yabai](yabai) MacOs
+- amethist: MacOS
 - dwm
 - i3
+- i3gaps
 
-Frequent use:
+Terminal emulator:
+
+- kitty: GPU accelerated terminal
+- st
+
+Shell:
 
 - fish: friendly interactive shell
-- vim: manage plugins with VimPlug
-- [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
-- [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
-- kitty: GPU accelerated terminal
-- [yabai](yabai): MacOS tiling manager.
-- sxhkd: change keyboard keys
-- tmux: terminal multiplexer
-- pyflakes: syntax checker
-- pylintrc: python linter more strict than pyflakes
-- black: autoformatter
-
-some use:
-
-- gitignore: global system git ignore
-- ag ignore: ag is nicer than grep to search words
-- flake8: python linter
-
-rare use:
-
-- zathura: pdf reader
-- qutebrowser: browser
-- newsboat: rss feed reader
-- i3gaps: tiling windows manager for linux. I use dwm in linux and amethist in MacOs
-- vifm: vim-inspired terminal-based file-browser
-- mpv: video
 - bashrc: bash terminal
 - zsh: z-shell terminal
 - xonshrc: python-based terminal
 
-Stopped using:
+Command prompt
 
-- amethist: tiling manager for OS
+- [starship](https://starship.rs/config/#prompt)
 
-Other guides
+Terminal file manager:
 
-- [welcome to bay area](welcome-to-bay-area)
+- [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
+- [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
+- vifm: vim-inspired terminal-based file-browser
+
+- sxhkd: change keyboard keys
+- tmux: terminal multiplexer
+
+Linter:
+
+- pyflakes: syntax checker
+- pylintrc: python linter more strict than pyflakes
+- flake8: python linter
+
+Autoformatter:
+
+- black: autoformatter
+- prettier: formatter
+
+Search:
+
+- fzf: fuzzy finder
+- autojump:
+- ag: the silver searcher is nicer than grep (~/.agingore)
+- rg: ripgrep (faster)
+
+Git:
+
+- gitignore: global system git ignore
+
+Reader:
+
+- zathura: pdf reader
+- newsboat: rss feed reader
+
+Video:
+
+- mpv: video
+
+Browser:
+
+- qutebrowser: browser
 
 System overview:
 
@@ -60,6 +82,10 @@ aws services:
 - eks: kubernetes
 - paralell-cluster: sun grid engine to queue and run bash jobs. can be ellastic.
 - s3: block storage
+
+Other guides
+
+- [welcome to bay area](welcome-to-bay-area)
 
 References:
 
