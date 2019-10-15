@@ -15,7 +15,7 @@ Frequent use:
 - [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
 - [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
 - kitty: GPU accelerated terminal
-- yabai: MacOS tiling manager.
+- [yabai](yabai): MacOS tiling manager.
 - sxhkd: change keyboard keys
 - tmux: terminal multiplexer
 - pyflakes: syntax checker
@@ -44,10 +44,22 @@ Stopped using:
 
 - amethist: tiling manager for OS
 
-
 Other guides
 
 - [welcome to bay area](welcome-to-bay-area)
+
+System overview:
+
+- glances
+- htop
+
+aws services:
+
+- lifecycle manager: snap machines
+- ec2: virtual private
+- eks: kubernetes
+- paralell-cluster: sun grid engine to queue and run bash jobs. can be ellastic.
+- s3: block storage
 
 References:
 
