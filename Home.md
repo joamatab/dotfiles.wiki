@@ -68,7 +68,7 @@ Video:
 
 Browser:
 
-- qutebrowser: browser
+- qutebrowser: 
 
 System overview:
 
