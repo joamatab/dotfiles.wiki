@@ -26,6 +26,10 @@ Command prompt
 
 - [starship](https://starship.rs/config/#prompt)
 
+lsd:
+
+- [lsd](lsd): ls deluxe
+
 Terminal file manager:
 
 - [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
@@ -68,7 +72,7 @@ Video:
 
 Browser:
 
-- qutebrowser: 
+- qutebrowser:
 
 System overview:
 
