@@ -30,13 +30,24 @@ lsd:
 
 - [lsd](lsd): ls deluxe
 
+keyboard:
+
+- sxhkd: change keyboard keys
+- [karabiner-elements](https://github.com/tekezo/Karabiner-Elements): remap keys in MacOs
+
+browse the web:
+
+- googler
+- s-search
+
 Terminal file manager:
 
 - [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
 - [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
 - vifm: vim-inspired terminal-based file-browser
 
-- sxhkd: change keyboard keys
+Terminal:
+
 - tmux: terminal multiplexer
 
 Linter:
