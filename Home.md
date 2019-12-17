@@ -1,92 +1,74 @@
 # Programs
 
-- [vim](vim)
+- editor:
+  - [vim](vim)
+  - tmux: terminal multiplexer
+- Tiling manager:
+  - mac os
+    - [yabai](yabai) prefered
+    - amethist
+  - i3wm
+  - i3gaps
+  - dwm
+  - bspwm
+- Terminal:
+  - kitty: GPU accelerated terminal
+  - st
+- Shell:
+  - fish: friendly interactive shell
+  - bashrc: bash terminal
+  - zsh: z-shell terminal
+  - xonshrc: python-based terminal
+  - [starship](https://starship.rs/config/#prompt): command prompt for bash
+  - [lsd](lsd): ls deluxe
+- keyboard:
+  - sxhkd: change keyboard keys
+  - [karabiner-elements](https://github.com/tekezo/Karabiner-Elements): remap keys in MacOs
+- browse the web:
 
-Tiling manager:
+  - googler
+  - s-search
 
-- [yabai](yabai) MacOs
-- amethist: MacOS
-- dwm
-- i3
-- i3gaps
+- Terminal file manager:
 
-Terminal emulator:
+  - [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
+  - [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
+  - vifm: vim-inspired terminal-based file-browser
 
-- kitty: GPU accelerated terminal
-- st
+- Linter:
 
-Shell:
+  - pyflakes: syntax checker
+  - pylintrc: python linter more strict than pyflakes
+  - flake8: python linter
 
-- fish: friendly interactive shell
-- bashrc: bash terminal
-- zsh: z-shell terminal
-- xonshrc: python-based terminal
+- Autoformatter:
 
-Command prompt
+  - black: python
+  - prettier: markdown ...
 
-- [starship](https://starship.rs/config/#prompt)
+- Search files:
 
-lsd:
+  - fzf: fuzzy finder
+  - autojump:
 
-- [lsd](lsd): ls deluxe
+- Search text:
+  - ag: the silver searcher (~/.agingore)
+  - rg: ripgrep (faster)
 
-keyboard:
+* Reader:
+  - zathura: pdf reader
+  - newsboat: rss feed reader
 
-- sxhkd: change keyboard keys
-- [karabiner-elements](https://github.com/tekezo/Karabiner-Elements): remap keys in MacOs
+- video:
+  - mpv
+- music
 
-browse the web:
+  - cmus
+  - moc
+  - ncmpcpp
 
-- googler
-- s-search
-
-Terminal file manager:
-
-- [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
-- [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
-- vifm: vim-inspired terminal-based file-browser
-
-Terminal:
-
-- tmux: terminal multiplexer
-
-Linter:
-
-- pyflakes: syntax checker
-- pylintrc: python linter more strict than pyflakes
-- flake8: python linter
-
-Autoformatter:
-
-- black: autoformatter
-- prettier: formatter
-
-Search:
-
-- fzf: fuzzy finder
-- autojump:
-- ag: the silver searcher is nicer than grep (~/.agingore)
-- rg: ripgrep (faster)
-
-Git:
-
-- gitignore: global system git ignore
-
-Reader:
-
-- zathura: pdf reader
-- newsboat: rss feed reader
-
-Media:
-
-- mpv: video
-- cmus
-- moc
-- ncmpcpp 
-
-Browser:
-
-- qutebrowser:
+- Browser:
+  - qutebrowser:
 
 System overview:
 
