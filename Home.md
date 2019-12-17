@@ -77,9 +77,12 @@ Reader:
 - zathura: pdf reader
 - newsboat: rss feed reader
 
-Video:
+Media:
 
 - mpv: video
+- cmus
+- moc
+- ncmpcpp 
 
 Browser:
 
