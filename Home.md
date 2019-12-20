@@ -24,64 +24,49 @@
 - keyboard:
   - sxhkd: change keyboard keys
   - [karabiner-elements](https://github.com/tekezo/Karabiner-Elements): remap keys in MacOs
-- browse the web:
-
+- browse the web
   - googler
   - s-search
-
-- Terminal file manager:
-
+- documentation
+  - dash
+  - zeal
+- Terminal file manager
   - [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
   - [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
   - vifm: vim-inspired terminal-based file-browser
-
-- Linter:
-
+- Linter
   - pyflakes: syntax checker
   - pylintrc: python linter more strict than pyflakes
   - flake8: python linter
-
-- Autoformatter:
-
+- Autoformatter
   - black: python
-  - prettier: markdown ...
-
-- Search files:
-
+  - prettier: markdown
+- Search files
   - fzf: fuzzy finder
   - autojump:
-
-- Search text:
+- Search text
   - ag: the silver searcher (~/.agingore)
   - rg: ripgrep (faster)
-
-* Reader:
+- Reader
   - zathura: pdf reader
   - newsboat: rss feed reader
-
-- video:
+- video
   - mpv
 - music
-
   - cmus
   - moc
   - ncmpcpp
-
-- Browser:
+- Browser
   - qutebrowser:
-
-System overview:
-
-- glances
-- htop
-
-aws services:
-
-- lifecycle manager: snap machines
-- ec2: virtual private
-- eks: kubernetes
-- paralell-cluster: sun grid engine to queue and run bash jobs. can be ellastic.
-- s3: block storage
+- System overview
+  - glances
+  - htop
+- aws services
+  - lifecycle manager: snap machines
+  - ec2: virtual private
+  - eks: kubernetes
+  - paralell-cluster: sun grid engine to queue and run bash jobs. can be ellastic.
+  - s3: block storage
 
 Other guides
 
