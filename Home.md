@@ -4,9 +4,7 @@
   - [vim](vim)
   - tmux: terminal multiplexer
 - Tiling manager:
-  - mac os
-    - [yabai](yabai) prefered
-    - amethist
+  - [yabai](yabai) MacOS
   - i3wm
   - i3gaps
   - dwm
@@ -51,7 +49,9 @@
   - zathura: pdf reader
   - newsboat: rss feed reader
 - video
-  - mpv
+  - mpv: player
+  - kdenlive: editor
+  - losslesscut: cutter
 - music
   - cmus
   - moc
@@ -67,6 +67,9 @@
   - eks: kubernetes
   - paralell-cluster: sun grid engine to queue and run bash jobs. can be ellastic.
   - s3: block storage
+- macOs
+  - Cheatsheet: hold on command to see which key bindings you can use for each application
+  - karabiner-elements: map caps lock to control/escape, map option +hjkl to arrows, swap colon and semicolon
 
 Other guides
 
