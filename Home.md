@@ -3,19 +3,33 @@
 - editor:
   - [vim](vim)
   - tmux: terminal multiplexer
+- Linter
+  - pyflakes: syntax checker
+  - pylintrc: python linter more strict than pyflakes
+  - flake8: python linter
+- Autoformatter
+  - black: python
+  - prettier: markdown, yaml
+- Search text
+  - ag: the silver searcher (~/.agingore)
+  - rg: ripgrep (faster)
+- Reader
+  - zathura: pdf reader
+  - newsboat: rss feed reader
+  - [fx](fx): json
 - Tiling manager:
-  - [yabai](yabai) MacOS
+  - bspwm
   - i3wm
   - i3gaps
   - dwm
-  - bspwm
+  - [yabai](yabai) MacOS window manager
 - Terminal:
   - kitty: GPU accelerated terminal
   - st
 - Shell:
   - fish: friendly interactive shell
-  - bashrc: bash terminal
   - zsh: z-shell terminal
+  - bashrc: bash terminal
   - xonshrc: python-based terminal
   - [starship](https://starship.rs/config/#prompt): command prompt for bash
   - [lsd](lsd): ls deluxe
@@ -26,28 +40,17 @@
   - googler
   - s-search
 - documentation
-  - dash
-  - zeal
+  - dash: for mac
+  - zeal: for linux
 - Terminal file manager
   - [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
   - [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
   - vifm: vim-inspired terminal-based file-browser
-- Linter
-  - pyflakes: syntax checker
-  - pylintrc: python linter more strict than pyflakes
-  - flake8: python linter
-- Autoformatter
-  - black: python
-  - prettier: markdown
+- move around
+  - autojump:
 - Search files
   - fzf: fuzzy finder
-  - autojump:
-- Search text
-  - ag: the silver searcher (~/.agingore)
-  - rg: ripgrep (faster)
-- Reader
-  - zathura: pdf reader
-  - newsboat: rss feed reader
+  - locate
 - video
   - mpv: player
   - kdenlive: editor
@@ -61,19 +64,22 @@
 - System overview
   - glances
   - htop
+  - neofetch
+  - top
 - aws services
   - lifecycle manager: snap machines
   - ec2: virtual private
   - eks: kubernetes
   - paralell-cluster: sun grid engine to queue and run bash jobs. can be ellastic.
   - s3: block storage
-- macOs
+- macOs specific apps:
   - Cheatsheet: hold on command to see which key bindings you can use for each application
   - karabiner-elements: map caps lock to control/escape, map option +hjkl to arrows, swap colon and semicolon
 
 Other guides
 
 - [welcome to bay area](welcome-to-bay-area)
+- [Awesome photonics](Awesome-photonics)
 
 References:
 
