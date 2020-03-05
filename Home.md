@@ -25,7 +25,7 @@
   - [yabai](yabai) MacOS window manager
 - Terminal:
   - kitty: GPU accelerated terminal
-  - st
+  - [st](st)
 - Shell:
   - fish: friendly interactive shell
   - zsh: z-shell terminal
@@ -75,6 +75,14 @@
 - macOs specific apps:
   - Cheatsheet: hold on command to see which key bindings you can use for each application
   - karabiner-elements: map caps lock to control/escape, map option +hjkl to arrows, swap colon and semicolon
+- open files
+    - [xdg open](xdg-open)
+- control
+    - network
+        - nmcli: command line
+        - nmtui: text GUI
+    - audio
+        - pavucontrol
 
 Other guides
 
