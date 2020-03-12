@@ -2,14 +2,6 @@
 
 - editor:
   - [vim](vim)
-  - tmux: terminal multiplexer
-- Linter
-  - pyflakes: syntax checker
-  - pylintrc: python linter more strict than pyflakes
-  - flake8: python linter
-- Autoformatter
-  - black: python
-  - prettier: markdown, yaml
 - Search text
   - ag: the silver searcher (~/.agingore)
   - rg: ripgrep (faster)
@@ -26,6 +18,7 @@
 - Terminal:
   - kitty: GPU accelerated terminal
   - [st](st)
+  - tmux: terminal multiplexer
 - Shell:
   - fish: friendly interactive shell
   - zsh: z-shell terminal
@@ -84,7 +77,22 @@
     - audio
         - pavucontrol
 
-Other guides
+# Python
+
+- Linter
+  - pyflakes: syntax checker
+  - pylintrc: python linter more strict than pyflakes
+  - flake8: python linter
+- Autoformatter
+  - [black](black): python
+  - prettier: markdown, yaml
+  - [isort](isort)
+- Testing
+  - [pytest](pytest)
+- [pre commit](pre-commit)
+   
+   
+# Other guides
 
 - [welcome to bay area](welcome-to-bay-area)
 - [Awesome photonics](Awesome-photonics)
