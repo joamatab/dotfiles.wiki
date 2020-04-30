@@ -2,14 +2,6 @@
 
 - editor:
   - [vim](vim)
-  - tmux: terminal multiplexer
-- Linter
-  - pyflakes: syntax checker
-  - pylintrc: python linter more strict than pyflakes
-  - flake8: python linter
-- Autoformatter
-  - black: python
-  - prettier: markdown, yaml
 - Search text
   - ag: the silver searcher (~/.agingore)
   - rg: ripgrep (faster)
@@ -25,7 +17,8 @@
   - [yabai](yabai) MacOS window manager
 - Terminal:
   - kitty: GPU accelerated terminal
-  - st
+  - [st](st)
+  - tmux: terminal multiplexer
 - Shell:
   - fish: friendly interactive shell
   - zsh: z-shell terminal
@@ -75,8 +68,31 @@
 - macOs specific apps:
   - Cheatsheet: hold on command to see which key bindings you can use for each application
   - karabiner-elements: map caps lock to control/escape, map option +hjkl to arrows, swap colon and semicolon
+- open files
+    - [xdg open](xdg-open)
+- control
+    - network
+        - nmcli: command line
+        - nmtui: text GUI
+    - audio
+        - pavucontrol
 
-Other guides
+# Python
+
+- Linter
+  - pyflakes: syntax checker
+  - pylintrc: python linter more strict than pyflakes
+  - flake8: python linter
+- Autoformatter
+  - [black](black): python
+  - prettier: markdown, yaml
+  - [isort](isort)
+- Testing
+  - [pytest](pytest)
+- [pre commit](pre-commit)
+   
+   
+# Other guides
 
 - [xdg base directory specification](xdg-base-directory-specification)
 - [welcome to bay area](welcome-to-bay-area)
