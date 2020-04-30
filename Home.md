@@ -78,6 +78,7 @@
 
 Other guides
 
+- [xdg base directory specification](xdg-base-directory-specification)
 - [welcome to bay area](welcome-to-bay-area)
 - [Awesome photonics](Awesome-photonics)
 
