@@ -70,6 +70,10 @@
   - karabiner-elements: map caps lock to control/escape, map option +hjkl to arrows, swap colon and semicolon
 - open files
     - [xdg open](xdg-open)
+- launcher
+    - dmenu
+    - rofi
+    - synapse
 - control
     - network
         - nmcli: command line
