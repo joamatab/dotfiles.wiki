@@ -1,6 +1,6 @@
 # Pre-commit hook
 
-Yoy can define a precommit hook
+You can define a precommit hook that runs commands before you `git commit`
 
 - [nb-ensure-clean - Ensure that committed Jupyter notebooks contain no outputs](https://gitlab.com/iamlikeme/nbhooks)
 
