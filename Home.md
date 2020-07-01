@@ -1,4 +1,4 @@
-# Programs
+# Local apps
 
 - editor:
   - [vim](vim)
@@ -76,6 +76,11 @@
         - nmtui: text GUI
     - audio
         - pavucontrol
+
+        
+# Server apps
+
+- [Library](https://github.com/nytimes/library)
 
 # Python
 
