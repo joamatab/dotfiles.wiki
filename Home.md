@@ -1,10 +1,53 @@
 # Programs
 
-- window manager: i3, I use Alt as the `mod` key
+- sxhkd: shortcuts
+  - mod + enter terminal
   - mod + q: close window
-  - mod + Shift + x: lock screen window
+  - mod + X: lock screen window
+  - mod + d: rofi launcher
+  - mod + D: dmenu
+  - mod + y calendar
+  - mod + n newsboat
+  - mod + m $MUSIC
+  - mod + e firefox
+  - mod + w google-chrome
+  - mod + -/+ increase/decrease volume 
+  - mod + -/+ increase/decrease volume 
+  - mod + M mute toggle
+  - mod + o toggle external monitor
+- dwm window manager
+  - mod + h/j/k/l move to different windows
+  - mod + J/K move a window around
+  - mod + H/L resize window 
+  - mod + a toggle gaps
+  - mod + b toggle status bar
+  - mod + f toggle full-screen
+  - mod + 1..9 go to a workspace
+  - mod + Shift + 1..9 send current window to a desktop
+  - super+(shift+)t/y/u/i New layouts: bstack, fibonacci, deck, centered master 
+- Tiling window manager:
+  - **[dwm](dwm)**
+  - i3wm
+  - bspwm
+  - i3gaps
+  - [yabai](yabai) MacOS window manager
+- Terminal:
+  - kitty: GPU accelerated terminal
+  - [st](st)
+  - tmux: terminal multiplexer
 - editor:
   - [vim](vim)
+- Shell:
+  - fish: friendly interactive shell
+  - zsh: z-shell terminal
+  - bashrc: bash terminal
+  - xonshrc: python-based terminal
+  - [starship](https://starship.rs/config/#prompt): command prompt for bash
+  - [lsd](lsd): ls deluxe
+- launcher
+  - **dmenu**
+  - **rofi**
+  - synapse
 - Search text
   - grep:
   - ag: the silver searcher (~/.agingore)
@@ -13,26 +56,6 @@
   - zathura: pdf reader
   - newsboat: rss feed reader
   - [fx](fx): json
-- Tiling manager:
-  - bspwm
-  - i3wm
-  - i3gaps
-  - [dwm](dwm)
-  - [yabai](yabai) MacOS window manager
-- Terminal:
-  - kitty: GPU accelerated terminal
-  - [st](st)
-  - tmux: terminal multiplexer
-- Shell:
-  - fish: friendly interactive shell
-  - zsh: z-shell terminal
-  - bashrc: bash terminal
-  - xonshrc: python-based terminal
-  - [starship](https://starship.rs/config/#prompt): command prompt for bash
-  - [lsd](lsd): ls deluxe
-- keyboard:
-  - sxhkd: change keyboard keys
-  - [karabiner-elements](https://github.com/tekezo/Karabiner-Elements): remap keys in MacOs
 - browse the web
   - googler
   - s-search
@@ -53,10 +76,11 @@
   - kdenlive: editor
   - losslesscut: cutter
 - music
-  - cmus
+  - **cmus**
   - moc
   - ncmpcpp
 - Browser
+  - **firefox**
   - qutebrowser
 - System overview
   - glances
@@ -65,15 +89,12 @@
   - top
   - [mons](mons): manage monitors config from the terminal
   - [xrandr](xrandr)
-- macOs specific apps:
+- macOs:
   - Cheatsheet: hold on command to see which key bindings you can use for each application
   - karabiner-elements: map caps lock to control/escape, map option +hjkl to arrows, swap colon and semicolon
+  - [karabiner-elements](https://github.com/tekezo/Karabiner-Elements): remap keys in MacOs
 - open files
   - [xdg open](xdg-open)
-- launcher
-  - dmenu
-  - rofi
-  - synapse
 - System preferences
   - network manager for LAN and wifi
     - nmcli: command line
@@ -92,10 +113,11 @@
 
 # Python tools
 
-- Linter
-  - pyflakes: syntax checker
-  - pylintrc: python linter more strict than pyflakes
-  - flake8: python linter
+- [jupyerlab](jupyerlab)
+- Linter: checks for syntax errors
+  - *flake8*
+  - pyflakes 
+  - pylintrc
 - Autoformatter
   - [black](black): python
   - prettier: markdown, yaml
@@ -107,10 +129,11 @@
 
 # Youtube
 
+
 - [luke smith](https://www.youtube.com/c/LukeSmithxyz/)
 - [brodie robertson](https://www.youtube.com/channel/UCld68syR8Wi-GY_n4CaoJGA)
 - [pycon2020](https://www.youtube.com/channel/UCMjMBMGt0WJQLeluw6qNJuA)
-    - [[effective visualizations](effective-visualizations)]
+    - [effective visualizations](effective-visualizations)
     - [modern-python-developer-toolkit](https://pycon.switowski.com)
 - [Kris Occhipinti](https://www.youtube.com/channel/UCf93fPKwotph47H3_KDcRyg)
 - [mental otlaw](https://www.youtube.com/channel/UC7YOGHUfC1Tb6E4pudI9STA)
@@ -120,19 +143,15 @@
 - [gotbletu](https://www.youtube.com/channel/UCkf4VIqu3Acnfzuk3kRIFwA)
 
 
-# Tutorials
-
 
 # Other guides
 
 - [xdg base directory specification](xdg-base-directory-specification)
 - [welcome to bay area](welcome-to-bay-area)
 - [Awesome photonics](Awesome-photonics)
-
-References:
-
-- https://dotfiles.github.io/
-- https://github.com/Yukaii/dotfiles
-- https://github.com/atomantic/dotfiles
-- https://github.com/gotbletu/dotfiles
-- https://github.com/LukeSmithxyz/voidrice
+- [public speaking](https://github.com/vmbrasseur/Public_Speaking)
+- [dotfiles](https://dotfiles.github.io/)
+    - https://github.com/Yukaii/dotfiles
+    - https://github.com/atomantic/dotfiles
+    - https://github.com/gotbletu/dotfiles
+    - https://github.com/LukeSmithxyz/voidrice
