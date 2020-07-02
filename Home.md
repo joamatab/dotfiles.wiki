@@ -1,8 +1,12 @@
-# Local apps
+# Programs
 
+- window manager: i3, I use Alt as the `mod` key
+  - mod + q: close window
+  - mod + Shift + x: lock screen window
 - editor:
   - [vim](vim)
 - Search text
+  - grep:
   - ag: the silver searcher (~/.agingore)
   - rg: ripgrep (faster)
 - Reader
@@ -13,7 +17,7 @@
   - bspwm
   - i3wm
   - i3gaps
-  - dwm
+  - [dwm](dwm)
   - [yabai](yabai) MacOS window manager
 - Terminal:
   - kitty: GPU accelerated terminal
@@ -53,36 +57,40 @@
   - moc
   - ncmpcpp
 - Browser
-  - qutebrowser:
+  - qutebrowser
 - System overview
   - glances
   - htop
   - neofetch
   - top
+  - [mons](mons): manage monitors config from the terminal
+  - [xrandr](xrandr)
+- macOs specific apps:
+  - Cheatsheet: hold on command to see which key bindings you can use for each application
+  - karabiner-elements: map caps lock to control/escape, map option +hjkl to arrows, swap colon and semicolon
+- open files
+  - [xdg open](xdg-open)
+- launcher
+  - dmenu
+  - rofi
+  - synapse
+- System preferences
+  - network manager for LAN and wifi
+    - nmcli: command line
+    - nmtui: text GUI
+  - audio
+    - pavucontrol
+
+# VPS
+
 - aws services
   - lifecycle manager: snap machines
   - ec2: virtual private
   - eks: kubernetes
   - paralell-cluster: sun grid engine to queue and run bash jobs. can be ellastic.
   - s3: block storage
-- macOs specific apps:
-  - Cheatsheet: hold on command to see which key bindings you can use for each application
-  - karabiner-elements: map caps lock to control/escape, map option +hjkl to arrows, swap colon and semicolon
-- open files
-    - [xdg open](xdg-open)
-- control
-    - network
-        - nmcli: command line
-        - nmtui: text GUI
-    - audio
-        - pavucontrol
 
-        
-# Server apps
-
-- [Library](https://github.com/nytimes/library)
-
-# Python
+# Python tools
 
 - Linter
   - pyflakes: syntax checker
@@ -95,10 +103,29 @@
 - Testing
   - [pytest](pytest)
 - [pre commit](pre-commit)
-   
-   
+
+
+# Youtube
+
+- [luke smith](https://www.youtube.com/c/LukeSmithxyz/)
+- [brodie robertson](https://www.youtube.com/channel/UCld68syR8Wi-GY_n4CaoJGA)
+- [pycon2020](https://www.youtube.com/channel/UCMjMBMGt0WJQLeluw6qNJuA)
+    - [[effective visualizations](effective-visualizations)]
+    - [modern-python-developer-toolkit](https://pycon.switowski.com)
+- [Kris Occhipinti](https://www.youtube.com/channel/UCf93fPKwotph47H3_KDcRyg)
+- [mental otlaw](https://www.youtube.com/channel/UC7YOGHUfC1Tb6E4pudI9STA)
+- msjche
+    - [youtube](https://www.youtube.com/channel/UCMZxtiWIdrXUUbWMAe6D-Iw)
+    - [github](https://github.com/msjche)
+- [gotbletu](https://www.youtube.com/channel/UCkf4VIqu3Acnfzuk3kRIFwA)
+
+
+# Tutorials
+
+
 # Other guides
 
+- [xdg base directory specification](xdg-base-directory-specification)
 - [welcome to bay area](welcome-to-bay-area)
 - [Awesome photonics](Awesome-photonics)
 
