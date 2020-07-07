@@ -1,30 +1,5 @@
 # Programs
 
-- sxhkd: shortcuts
-  - mod + enter terminal
-  - mod + q: close window
-  - mod + X: lock screen window
-  - mod + d: rofi launcher
-  - mod + D: dmenu
-  - mod + y calendar
-  - mod + n newsboat
-  - mod + m $MUSIC
-  - mod + e firefox
-  - mod + w google-chrome
-  - mod + -/+ increase/decrease volume 
-  - mod + -/+ increase/decrease volume 
-  - mod + M mute toggle
-  - mod + o toggle external monitor
-- dwm window manager
-  - mod + h/j/k/l move to different windows
-  - mod + J/K move a window around
-  - mod + H/L resize window 
-  - mod + a toggle gaps
-  - mod + b toggle status bar
-  - mod + f toggle full-screen
-  - mod + 1..9 go to a workspace
-  - mod + Shift + 1..9 send current window to a desktop
-  - super+(shift+)t/y/u/i New layouts: bstack, fibonacci, deck, centered master 
 - Tiling window manager:
   - **[dwm](dwm)**
   - i3wm
@@ -34,14 +9,15 @@
 - Terminal:
   - kitty: GPU accelerated terminal
   - [st](st)
+  - alacritty
   - tmux: terminal multiplexer
 - editor:
   - [vim](vim)
 - Shell:
   - fish: friendly interactive shell
   - zsh: z-shell terminal
-  - bashrc: bash terminal
   - xonshrc: python-based terminal
+  - bashrc: bash terminal
   - [starship](https://starship.rs/config/#prompt): command prompt for bash
   - [lsd](lsd): ls deluxe
 - launcher
@@ -59,9 +35,11 @@
 - browse the web
   - googler
   - s-search
+  - howdoi
+  - tldr
+  - cheat
 - documentation
-  - dash: for mac
-  - zeal: for linux
+  - zeal: 
 - Terminal file manager
   - [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
   - [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
@@ -90,6 +68,7 @@
   - [mons](mons): manage monitors config from the terminal
   - [xrandr](xrandr)
 - macOs:
+  - dash: macOs
   - Cheatsheet: hold on command to see which key bindings you can use for each application
   - karabiner-elements: map caps lock to control/escape, map option +hjkl to arrows, swap colon and semicolon
   - [karabiner-elements](https://github.com/tekezo/Karabiner-Elements): remap keys in MacOs
@@ -97,10 +76,11 @@
   - [xdg open](xdg-open)
 - System preferences
   - network manager for LAN and wifi
-    - nmcli: command line
     - nmtui: text GUI
+    - nmcli: command line
   - audio
     - pavucontrol
+
 
 # VPS
 
@@ -129,7 +109,6 @@
 
 # Youtube
 
-
 - [luke smith](https://www.youtube.com/c/LukeSmithxyz/)
 - [brodie robertson](https://www.youtube.com/channel/UCld68syR8Wi-GY_n4CaoJGA)
 - [pycon2020](https://www.youtube.com/channel/UCMjMBMGt0WJQLeluw6qNJuA)
@@ -143,15 +122,46 @@
 - [gotbletu](https://www.youtube.com/channel/UCkf4VIqu3Acnfzuk3kRIFwA)
 
 
+# Awesome
+
+- [python](https://github.com/vinta/awesome-python)
+- [photonics](Awesome-photonics)
+- [public speaking](https://github.com/vmbrasseur/Public_Speaking)
 
 # Other guides
 
 - [xdg base directory specification](xdg-base-directory-specification)
 - [welcome to bay area](welcome-to-bay-area)
-- [Awesome photonics](Awesome-photonics)
-- [public speaking](https://github.com/vmbrasseur/Public_Speaking)
 - [dotfiles](https://dotfiles.github.io/)
     - https://github.com/Yukaii/dotfiles
     - https://github.com/atomantic/dotfiles
     - https://github.com/gotbletu/dotfiles
     - https://github.com/LukeSmithxyz/voidrice
+
+# My shortcuts 
+
+- sxhkd: shortcuts
+  - mod + enter terminal
+  - mod + q: close window
+  - mod + X: lock screen window
+  - mod + d: rofi launcher
+  - mod + D: dmenu
+  - mod + y calendar
+  - mod + n newsboat
+  - mod + m $MUSIC
+  - mod + e firefox
+  - mod + w google-chrome
+  - mod + -/+ increase/decrease volume 
+  - mod + -/+ increase/decrease volume 
+  - mod + M mute toggle
+  - mod + o toggle external monitor
+- dwm window manager
+  - mod + h/j/k/l move to different windows
+  - mod + J/K move a window around
+  - mod + H/L resize window 
+  - mod + a toggle gaps
+  - mod + b toggle status bar
+  - mod + f toggle full-screen
+  - mod + 1..9 go to a workspace
+  - mod + Shift + 1..9 send current window to a desktop
+  - super+(shift+)t/y/u/i New layouts: bstack, fibonacci, deck, centered master 
