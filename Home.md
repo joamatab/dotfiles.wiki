@@ -16,7 +16,7 @@
 - Shell:
   - fish: friendly interactive shell
   - zsh: z-shell terminal
-  - xonshrc: python-based terminal
+  - [xonshrc](xonshrc): python-based terminal
   - bashrc: bash terminal
   - [starship](https://starship.rs/config/#prompt): command prompt for bash
   - [lsd](lsd): ls deluxe
@@ -90,14 +90,16 @@
   - eks: kubernetes
   - paralell-cluster: sun grid engine to queue and run bash jobs. can be ellastic.
   - s3: block storage
+- serving your website with [github pages](github-pages)
+- netlify also has a nice free tier
 
 # Python tools
 
 - [jupyerlab](jupyerlab)
 - Linter: checks for syntax errors
   - *flake8*
-  - pyflakes 
   - pylintrc
+  - pyflakes 
 - Autoformatter
   - [black](black): python
   - prettier: markdown, yaml
@@ -105,6 +107,8 @@
 - Testing
   - [pytest](pytest)
 - [pre commit](pre-commit)
+- guides
+    - [hithhikers-guide-python](https://docs.python-guide.org/)
 
 
 # Youtube
@@ -122,13 +126,14 @@
 - [gotbletu](https://www.youtube.com/channel/UCkf4VIqu3Acnfzuk3kRIFwA)
 
 
-# Awesome
+# Guides
+
+Awesome:
 
 - [python](https://github.com/vinta/awesome-python)
 - [photonics](Awesome-photonics)
 - [public speaking](https://github.com/vmbrasseur/Public_Speaking)
 
-# Other guides
 
 - [xdg base directory specification](xdg-base-directory-specification)
 - [welcome to bay area](welcome-to-bay-area)
