@@ -93,8 +93,9 @@
 
 # Python tools
 
-- [pyenv](pyenv): manage your python versions
+- [pyenv](pyenv): install and run different python versions
 - [pipx](pipx): install packages that are available from different virtual environments
+- [packaging](packaging):
 - [jupyerlab](jupyerlab)
 - Linter: checks for syntax errors
   - *flake8*
