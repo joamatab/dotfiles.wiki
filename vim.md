@@ -2,6 +2,8 @@
 
 - [vim fugitive](vim-fugitive)
 - [vim wiki](vim-wiki)
+- [vim boxdraw](vim-boxdraw)
+
 
 
 # Links
