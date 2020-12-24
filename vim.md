@@ -5,6 +5,12 @@
 - [vim boxdraw](vim-boxdraw)
 
 
+# Experimenting
+
+- https://github.com/neoclide/coc-python
+- https://github.com/neoclide/coc.nvim
+
+
 
 # Links
 
@@ -12,3 +18,5 @@
 - https://github.com/rafi/vim-config
 - https://github.com/thoughtstream/Damian-Conway-s-Vim-Setup/blob/master/.vimrc
 - https://www.youtube.com/watch?v=aHm36-na4-4
+- https://www.vimfromscratch.com/articles/vim-for-python/
+- https://www.vimfromscratch.com/articles/vim-and-language-server-protocol/

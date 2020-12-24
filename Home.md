@@ -1,15 +1,14 @@
 # Programs
 
-- Tiling window manager:
+- [Tiling_window_manager](https://wiki.archlinux.org/index.php/Comparison_of_tiling_window_managers):
   - **[dwm](dwm)**
   - i3wm
   - bspwm
-  - i3gaps
-  - [yabai](yabai) MacOS window manager
+  - sway
 - Terminal:
-  - kitty: GPU accelerated terminal
+  - kitty: GPU accelerated 
+  - alacritty: GPU accelerated
   - [st](st)
-  - alacritty
   - tmux: terminal multiplexer
 - editor:
   - [vim](vim)
@@ -44,8 +43,10 @@
   - [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
   - [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
   - vifm: vim-inspired terminal-based file-browser
+- ucollage: images browser on terminal [repo](https://github.com/ckardaris/ucollage)
 - move around
-  - autojump:
+  - z.lua: fast [repo](https://github.com/skywind3000/z.lua.git)
+  - autojump: [repo](https://github.com/wting/autojump.git)
 - Search files
   - fzf: fuzzy finder
   - locate
@@ -65,15 +66,12 @@
   - htop
   - neofetch
   - top
+- Monitor display management:
   - [mons](mons): manage monitors config from the terminal
   - [xrandr](xrandr)
-- macOs:
-  - dash: macOs
-  - Cheatsheet: hold on command to see which key bindings you can use for each application
-  - karabiner-elements: map caps lock to control/escape, map option +hjkl to arrows, swap colon and semicolon
-  - [karabiner-elements](https://github.com/tekezo/Karabiner-Elements): remap keys in MacOs
 - open files
   - [xdg open](xdg-open)
+  - mimeopen
 - System preferences
   - network manager for LAN and wifi
     - nmtui: text GUI
@@ -81,6 +79,17 @@
   - audio
     - pavucontrol
 
+# MacOs only
+
+- documentation
+  - dash: 
+  - Cheatsheet: hold on command to see which key bindings you can use for each application
+- keyboard
+  - [karabiner-elements](https://github.com/tekezo/Karabiner-Elements): remap keys in MacOs. I map caps lock to control/escape
+- tiling window manager
+  - [yabai](yabai) MacOS window manager
+  - spectacle
+  - amethist
 
 # VPS
 
@@ -107,6 +116,7 @@
   - [black](black): python
   - prettier: markdown, yaml
   - [isort](isort)
+  - pre-commit hooks
 - Testing
   - [pytest](pytest)
 - [pre commit](pre-commit)
@@ -134,7 +144,7 @@
 Awesome:
 
 - [python](https://github.com/vinta/awesome-python)
-- [photonics](Awesome-photonics)
+- [photonics](https://github.com/joamatab/awesome_photonics)
 - [public speaking](https://github.com/vmbrasseur/Public_Speaking)
 
 
