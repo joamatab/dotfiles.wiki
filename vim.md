@@ -3,6 +3,7 @@
 - [vim fugitive](vim-fugitive)
 - [vim wiki](vim-wiki)
 - [vim boxdraw](vim-boxdraw)
+- [vim_surround](vim_surround)
 
 
 # Experimenting

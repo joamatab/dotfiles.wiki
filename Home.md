@@ -1,4 +1,22 @@
-# Programs
+# Tools I use
+
+| Tool                   | Task                      |
+| ---------------------- | ------------------------- |
+| manjaro arch linux     | os                        |
+| fish shell             | shell                     |
+| neovim                 | editor                    |
+| fd                     | find files                |
+| exa                    | list files                |
+| [ripgrep](ripgrep)     | search in files           |
+| tokei                  | count lines of code       |
+| [httpie](httpie)       | making HTTP requests      |
+| bat                    | show file contents        |
+| [sd](sd)               | replace files             |
+| [hyperfine](hyperfine) | benchmarking / time tools |
+| mdp                    | presentation              |
+| lf                     | terminal file browser     |
+
+# Alternatives
 
 - [Tiling_window_manager](https://wiki.archlinux.org/index.php/Comparison_of_tiling_window_managers):
   - **[dwm](dwm)**
@@ -6,7 +24,7 @@
   - bspwm
   - sway
 - Terminal:
-  - kitty: GPU accelerated 
+  - kitty: GPU accelerated
   - alacritty: GPU accelerated
   - [st](st)
   - tmux: terminal multiplexer
@@ -23,10 +41,6 @@
   - **dmenu**
   - **rofi**
   - synapse
-- Search text
-  - grep:
-  - ag: the silver searcher (~/.agingore)
-  - rg: ripgrep (faster)
 - Reader
   - zathura: pdf reader
   - newsboat: rss feed reader
@@ -38,7 +52,7 @@
   - tldr
   - cheat
 - documentation
-  - zeal: 
+  - zeal:
 - Terminal file manager
   - [lf: vim-inspired terminal-based file-browser. Written in go (faster)](https://github.com/gokcehan/lf)
   - [ranger-fm: vim-inspired terminal-based file-browser. Written in python](https://ranger.github.io/)
@@ -48,7 +62,7 @@
   - z.lua: fast [repo](https://github.com/skywind3000/z.lua.git)
   - autojump: [repo](https://github.com/wting/autojump.git)
 - Search files
-  - fzf: fuzzy finder
+  - [fzf](fzf): fuzzy finder
   - locate
 - video
   - mpv: player
@@ -68,6 +82,7 @@
   - top
 - Monitor display management:
   - [mons](mons): manage monitors config from the terminal
+  - arandr: manange monitors with GUI
   - [xrandr](xrandr)
 - open files
   - [xdg open](xdg-open)
@@ -82,7 +97,7 @@
 # MacOs only
 
 - documentation
-  - dash: 
+  - dash:
   - Cheatsheet: hold on command to see which key bindings you can use for each application
 - keyboard
   - [karabiner-elements](https://github.com/tekezo/Karabiner-Elements): remap keys in MacOs. I map caps lock to control/escape
@@ -109,35 +124,34 @@
 - [packaging](packaging):
 - [jupyerlab](jupyerlab)
 - Linter: checks for syntax errors
-  - *flake8*
+  - _flake8_
   - pylintrc
-  - pyflakes 
+  - pyflakes
 - Autoformatter
   - [black](black): python
-  - prettier: markdown, yaml
+  - [prettier autoformatter](https://prettier.io/playground/)
   - [isort](isort)
   - pre-commit hooks
 - Testing
   - [pytest](pytest)
 - [pre commit](pre-commit)
 - guides
-    - [hithhikers-guide-python](https://docs.python-guide.org/)
-
+  - [hithhikers-guide-python](https://docs.python-guide.org/)
 
 # Youtube
 
 - [luke smith](https://www.youtube.com/c/LukeSmithxyz/)
 - [brodie robertson](https://www.youtube.com/channel/UCld68syR8Wi-GY_n4CaoJGA)
 - [pycon2020](https://www.youtube.com/channel/UCMjMBMGt0WJQLeluw6qNJuA)
-    - [effective visualizations](effective-visualizations)
-    - [modern-python-developer-toolkit](https://pycon.switowski.com)
+  - [effective visualizations](effective-visualizations)
+  - [modern-python-developer-toolkit](https://pycon.switowski.com)
 - [Kris Occhipinti](https://www.youtube.com/channel/UCf93fPKwotph47H3_KDcRyg)
 - [mental otlaw](https://www.youtube.com/channel/UC7YOGHUfC1Tb6E4pudI9STA)
 - msjche
-    - [youtube](https://www.youtube.com/channel/UCMZxtiWIdrXUUbWMAe6D-Iw)
-    - [github](https://github.com/msjche)
+  - [youtube](https://www.youtube.com/channel/UCMZxtiWIdrXUUbWMAe6D-Iw)
+  - [github](https://github.com/msjche)
 - [gotbletu](https://www.youtube.com/channel/UCkf4VIqu3Acnfzuk3kRIFwA)
-
+- [command line](https://youtube.com/playlist?list=PLGRqvinbmf5BgSidCE7l-fYsK0We-btna)
 
 # Guides
 
@@ -147,16 +161,15 @@ Awesome:
 - [photonics](https://github.com/joamatab/awesome_photonics)
 - [public speaking](https://github.com/vmbrasseur/Public_Speaking)
 
-
 - [xdg base directory specification](xdg-base-directory-specification)
 - [welcome to bay area](welcome-to-bay-area)
 - [dotfiles](https://dotfiles.github.io/)
-    - https://github.com/Yukaii/dotfiles
-    - https://github.com/atomantic/dotfiles
-    - https://github.com/gotbletu/dotfiles
-    - https://github.com/LukeSmithxyz/voidrice
+  - https://github.com/Yukaii/dotfiles
+  - https://github.com/atomantic/dotfiles
+  - https://github.com/gotbletu/dotfiles
+  - https://github.com/LukeSmithxyz/voidrice
 
-# My shortcuts 
+# My shortcuts
 
 - sxhkd: shortcuts
   - mod + enter terminal
@@ -169,17 +182,16 @@ Awesome:
   - mod + m $MUSIC
   - mod + e firefox
   - mod + w google-chrome
-  - mod + -/+ increase/decrease volume 
-  - mod + -/+ increase/decrease volume 
+  - mod + -/+ increase/decrease volume
+  - mod + -/+ increase/decrease volume
   - mod + M mute toggle
-  - mod + o toggle external monitor
 - dwm window manager
   - mod + h/j/k/l move to different windows
   - mod + J/K move a window around
-  - mod + H/L resize window 
+  - mod + H/L resize window
   - mod + a toggle gaps
   - mod + b toggle status bar
   - mod + f toggle full-screen
   - mod + 1..9 go to a workspace
   - mod + Shift + 1..9 send current window to a desktop
-  - super+(shift+)t/y/u/i New layouts: bstack, fibonacci, deck, centered master 
+  - super+(shift+)t/y/u/i New layouts: bstack, fibonacci, deck, centered master
