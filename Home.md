@@ -2,21 +2,20 @@
 
 | Tool                   | Task                      |
 | ---------------------- | ------------------------- |
-| manjaro arch linux     | os                        |
 | fish shell             | shell                     |
-| neovim                 | editor                    |
+| [neovim](vim)                 | editor                    |
 | fd                     | find files                |
 | exa                    | list files                |
 | [ripgrep](ripgrep)     | search in files           |
+| lf                     | terminal file browser     |
+| bat                    | show file contents        |
 | tokei                  | count lines of code       |
 | [httpie](httpie)       | making HTTP requests      |
-| bat                    | show file contents        |
 | [sd](sd)               | replace files             |
 | [hyperfine](hyperfine) | benchmarking / time tools |
 | mdp                    | presentation              |
-| lf                     | terminal file browser     |
 
-# Alternatives
+Listed in order of preference.
 
 - [Tiling_window_manager](https://wiki.archlinux.org/index.php/Comparison_of_tiling_window_managers):
   - **[dwm](dwm)**
@@ -29,14 +28,12 @@
   - [st](st)
   - tmux: terminal multiplexer
 - editor:
-  - [vim](vim)
+  - [neovim](vim)
 - Shell:
   - fish: friendly interactive shell
   - zsh: z-shell terminal
   - [xonshrc](xonshrc): python-based terminal
-  - bashrc: bash terminal
   - [starship](https://starship.rs/config/#prompt): command prompt for bash
-  - [lsd](lsd): ls deluxe
 - launcher
   - **dmenu**
   - **rofi**
@@ -63,7 +60,7 @@
   - autojump: [repo](https://github.com/wting/autojump.git)
 - Search files
   - [fzf](fzf): fuzzy finder
-  - locate
+  - fd
 - video
   - mpv: player
   - kdenlive: editor
@@ -75,6 +72,8 @@
 - Browser
   - **firefox**
   - qutebrowser
+  - chromium
+  - brave
 - System overview
   - glances
   - htop
@@ -83,16 +82,20 @@
 - Monitor display management:
   - [mons](mons): manage monitors config from the terminal
   - arandr: manange monitors with GUI
-  - [xrandr](xrandr)
+  - [xrandr](xrandr): traditional command line tool
 - open files
-  - [xdg open](xdg-open)
   - mimeopen
+  - [xdg open](xdg-open)
 - System preferences
   - network manager for LAN and wifi
     - nmtui: text GUI
     - nmcli: command line
   - audio
     - pavucontrol
+- OS
+    - Manjaro arch
+    - fedora
+    - linux mint
 
 # MacOs only
 
