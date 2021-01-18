@@ -1,19 +1,20 @@
 # Tools I use
 
-| Tool                   | Task                      |
-| ---------------------- | ------------------------- |
-| fish shell             | shell                     |
-| [neovim](vim)                 | editor                    |
-| fd                     | find files                |
-| exa                    | list files                |
-| [ripgrep](ripgrep)     | search in files           |
-| lf                     | terminal file browser     |
-| bat                    | show file contents        |
-| tokei                  | count lines of code       |
-| [httpie](httpie)       | making HTTP requests      |
-| [sd](sd)               | replace files             |
-| [hyperfine](hyperfine) | benchmarking / time tools |
-| mdp                    | presentation              |
+| Tool                   | Task                            |
+| ---------------------- | ------------------------------- |
+| fish shell             | shell                           |
+| [neovim](vim)          | editor                          |
+| fd                     | find files                      |
+| exa                    | list files                      |
+| [ripgrep](ripgrep)     | search in files                 |
+| lf                     | terminal file browser           |
+| bat                    | show file contents              |
+| tokei                  | count lines of code             |
+| [httpie](httpie)       | making HTTP requests            |
+| [sd](sd)               | replace files                   |
+| dust                   | check file sizes and disk usage |
+| [hyperfine](hyperfine) | benchmarking / time tools       |
+| mdp                    | presentation                    |
 
 Listed in order of preference.
 
@@ -93,9 +94,9 @@ Listed in order of preference.
   - audio
     - pavucontrol
 - OS
-    - Manjaro arch
-    - fedora
-    - linux mint
+  - Manjaro arch
+  - fedora
+  - linux mint
 
 # MacOs only
 
@@ -128,8 +129,7 @@ Listed in order of preference.
 - [jupyerlab](jupyerlab)
 - Linter: checks for syntax errors
   - _flake8_
-  - pylintrc
-  - pyflakes
+  - pylint
 - Autoformatter
   - [black](black): python
   - [prettier autoformatter](https://prettier.io/playground/)
@@ -163,9 +163,8 @@ Awesome:
 - [python](https://github.com/vinta/awesome-python)
 - [photonics](https://github.com/joamatab/awesome_photonics)
 - [public speaking](https://github.com/vmbrasseur/Public_Speaking)
-
+- [rust](https://github.com/zzw922cn/awesome-rust)
 - [xdg base directory specification](xdg-base-directory-specification)
-- [welcome to bay area](welcome-to-bay-area)
 - [dotfiles](https://dotfiles.github.io/)
   - https://github.com/Yukaii/dotfiles
   - https://github.com/atomantic/dotfiles
