@@ -7,7 +7,7 @@
 | fd                     | find files                      |
 | exa                    | list files                      |
 | [ripgrep](ripgrep)     | search in files                 |
-| lf                     | terminal file browser           |
+| [lf](https://github.com/gokcehan/lf)                     | terminal file browser           |
 | bat                    | show file contents              |
 | tokei                  | count lines of code             |
 | [httpie](httpie)       | making HTTP requests            |
