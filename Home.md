@@ -7,6 +7,7 @@
 | fd                     | find files                      |
 | exa                    | list files                      |
 | [ripgrep](ripgrep)     | search in files                 |
+| [fastmod](fastmod)     | replace in files                 |
 | lf                     | terminal file browser           |
 | bat                    | show file contents              |
 | tokei                  | count lines of code             |
@@ -173,27 +174,35 @@ Awesome:
 
 # My shortcuts
 
-- sxhkd: shortcuts
-  - mod + enter terminal
-  - mod + q: close window
-  - mod + X: lock screen window
-  - mod + d: rofi launcher
-  - mod + D: dmenu
-  - mod + y calendar
-  - mod + n newsboat
-  - mod + m $MUSIC
-  - mod + e firefox
-  - mod + w google-chrome
-  - mod + -/+ increase/decrease volume
-  - mod + -/+ increase/decrease volume
-  - mod + M mute toggle
-- dwm window manager
-  - mod + h/j/k/l move to different windows
-  - mod + J/K move a window around
-  - mod + H/L resize window
-  - mod + a toggle gaps
-  - mod + b toggle status bar
-  - mod + f toggle full-screen
-  - mod + 1..9 go to a workspace
-  - mod + Shift + 1..9 send current window to a desktop
-  - super+(shift+)t/y/u/i New layouts: bstack, fibonacci, deck, centered master
+## sxhkd
+
+| key       | action                   |
+| --------- | ------------------------ |
+| mod + X   | lock screen window       |
+| mod + d   | rofi launcher            |
+| mod + D   | dmenu                    |
+| mod + y   | calendar                 |
+| mod + n   | newsboat                 |
+| mod + m   | $MUSIC                   |
+| mod + e   | firefox                  |
+| mod + w   | google-chrome            |
+| mod + -/+ | increase/decrease volume |
+| mod + M   | mute toggle              |
+
+## window manager
+
+| key                  | action                                                     |
+| -------------------- | ---------------------------------------------------------- |
+| mod + enter          | new terminal                                               |
+| mod + j/k            | move to last/next used window                              |
+| mod + J/K            | move master window to the position of the last/next window |
+| mod + h/l            | change width of master window                              |
+| mod + a              | toggle gaps                                                |
+| mod + b              | toggle status bar                                          |
+| mod + f              | toggle full-screen                                         |
+| mod + Shift + Space  | make current selected window float                         |
+| mod + s              | make current selected window sticky (follows you around)   |
+| mod + 1..9           | go to a workspace                                          |
+| mod + Shift + 1..9   | send current window to a desktop                           |
+| mod +(shift+)t/y/u/i | New layouts: bstack, fibonacci, deck, centered master      |
+| mod +space           | : make selected window the master                          |
