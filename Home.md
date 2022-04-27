@@ -1,21 +1,21 @@
 # Tools I use
 
-| Tool                   | Task                            |
-| ---------------------- | ------------------------------- |
-| fish shell             | shell                           |
-| [neovim](vim)          | editor                          |
-| fd                     | find files                      |
-| exa                    | list files                      |
-| [ripgrep](ripgrep)     | search in files                 |
-| [fastmod](fastmod)     | replace in files                 |
-| lf                     | terminal file browser           |
-| bat                    | show file contents              |
-| tokei                  | count lines of code             |
-| [httpie](httpie)       | making HTTP requests            |
-| [sd](sd)               | replace files                   |
-| dust                   | check file sizes and disk usage |
-| [hyperfine](hyperfine) | benchmarking / time tools       |
-| mdp                    | presentation                    |
+| Tool                                 | Task                            |
+| ------------------------------------ | ------------------------------- |
+| fish shell                           | shell                           |
+| [neovim](vim)                        | editor                          |
+| fd                                   | find files                      |
+| exa                                  | list files                      |
+| [ripgrep](ripgrep)                   | search in files                 |
+| [fastmod](fastmod)                   | replace in files                |
+| [lf](https://github.com/gokcehan/lf) | terminal file browser           |
+| bat                                  | show file contents              |
+| tokei                                | count lines of code             |
+| [httpie](httpie)                     | making HTTP requests            |
+| [sd](sd)                             | replace files                   |
+| dust                                 | check file sizes and disk usage |
+| [hyperfine](hyperfine)               | benchmarking / time tools       |
+| mdp                                  | presentation                    |
 
 Listed in order of preference.
 
@@ -183,7 +183,7 @@ Awesome:
 | mod + D   | dmenu                    |
 | mod + y   | calendar                 |
 | mod + n   | newsboat                 |
-| mod + m   | $MUSIC                   |
+| mod + m   | \$MUSIC                  |
 | mod + e   | firefox                  |
 | mod + w   | google-chrome            |
 | mod + -/+ | increase/decrease volume |
