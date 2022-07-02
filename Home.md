@@ -16,6 +16,7 @@
 | dust                                 | check file sizes and disk usage |
 | [hyperfine](hyperfine)               | benchmarking / time tools       |
 | mdp                                  | presentation                    |
+| baobab                               | disk usage analyzer                    |
 
 Listed in order of preference.
 
