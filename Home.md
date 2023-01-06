@@ -17,6 +17,7 @@
 | [hyperfine](hyperfine)               | benchmarking / time tools       |
 | mdp                                  | presentation                    |
 | baobab                               | disk usage analyzer                    |
+| kdiff3                               | merge conflict resolver                    |
 
 Listed in order of preference.
 
