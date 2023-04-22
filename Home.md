@@ -1,28 +1,34 @@
 # Tools I use
 
-| Tool                                 | Task                            |
-| ------------------------------------ | ------------------------------- |
-| fish shell                           | shell                           |
-| [neovim](vim)                        | editor                          |
-| fd                                   | find files                      |
-| exa                                  | list files                      |
-| [ripgrep](ripgrep)                   | search in files                 |
-| [fastmod](fastmod)                   | replace in files                |
-| [lf](https://github.com/gokcehan/lf) | terminal file browser           |
-| bat                                  | show file contents              |
-| tokei                                | count lines of code             |
-| [httpie](httpie)                     | making HTTP requests            |
-| [sd](sd)                             | replace files                   |
-| dust                                 | check file sizes and disk usage |
-| [hyperfine](hyperfine)               | benchmarking / time tools       |
-| mdp                                  | presentation                    |
-| baobab                               | disk usage analyzer                    |
-| kdiff3                               | merge conflict resolver                    |
+| Tool                                      | Task                            |
+| ----------------------------------------- | ------------------------------- |
+| fish shell                                | shell                           |
+| [neovim](vim)                             | editor                          |
+| fd                                        | find files                      |
+| exa                                       | list files                      |
+| [ripgrep](ripgrep)                        | search in files                 |
+| [fastmod](fastmod)                        | replace in files                |
+| [lf](https://github.com/gokcehan/lf)      | terminal file browser           |
+| bat                                       | show file contents              |
+| tokei                                     | count lines of code             |
+| [httpie](httpie)                          | making HTTP requests            |
+| [sd](sd)                                  | replace files                   |
+| dust                                      | check file sizes and disk usage |
+| [hyperfine](hyperfine)                    | benchmarking / time tools       |
+| baobab                                    | disk usage analyzer             |
+| kdiff3                                    | merge conflict resolver         |
+| [z](https://github.com/rupa/z)            | jump around                     |
+| mdp                                       | presentation                    |
+| tmux                                      | terminal multiplexer            |
+| bpython                                   | better ipython                  |
+| [jq](https://github.com/stedolan/jq)      | (command line JSON)             |
+| [mcfly](https://github.com/cantino/mcfly) | fly through your shell history  |
 
 Listed in order of preference.
 
 - [Tiling_window_manager](https://wiki.archlinux.org/index.php/Comparison_of_tiling_window_managers):
   - **[dwm](dwm)**
+  - awseome
   - i3wm
   - bspwm
   - sway
@@ -63,8 +69,8 @@ Listed in order of preference.
   - z.lua: fast [repo](https://github.com/skywind3000/z.lua.git)
   - autojump: [repo](https://github.com/wting/autojump.git)
 - Search files
-  - [fzf](fzf): fuzzy finder
   - fd
+  - [fzf](fzf): fuzzy finder
 - video
   - mpv: player
   - kdenlive: editor
@@ -97,9 +103,9 @@ Listed in order of preference.
   - audio
     - pavucontrol
 - OS
-  - Manjaro arch
-  - fedora
-  - linux mint
+  - Manjaro arch `sudo pacman -Syu PackageName`
+  - fedora `rpm PackageName`
+  - linux mint/ubuntu/debian. `sudo dpkg -i PackageDebian.deb`
 
 # MacOs only
 
@@ -191,7 +197,7 @@ Awesome:
 | mod + -/+ | increase/decrease volume |
 | mod + M   | mute toggle              |
 
-## window manager
+## DWM window manager
 
 | key                  | action                                                     |
 | -------------------- | ---------------------------------------------------------- |
