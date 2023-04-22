@@ -1,5 +1,7 @@
 # Tools I use
 
+## CLI
+
 | Tool                                      | Task                            |
 | ----------------------------------------- | ------------------------------- |
 | fish shell                                | shell                           |
@@ -10,19 +12,25 @@
 | [fastmod](fastmod)                        | replace in files                |
 | [lf](https://github.com/gokcehan/lf)      | terminal file browser           |
 | bat                                       | show file contents              |
-| tokei                                     | count lines of code             |
 | [httpie](httpie)                          | making HTTP requests            |
 | [sd](sd)                                  | replace files                   |
-| dust                                      | check file sizes and disk usage |
+| [dust](https://github.com/bootandy/dust)  | check file sizes and disk usage |
 | [hyperfine](hyperfine)                    | benchmarking / time tools       |
-| baobab                                    | disk usage analyzer             |
-| kdiff3                                    | merge conflict resolver         |
 | [z](https://github.com/rupa/z)            | jump around                     |
 | mdp                                       | presentation                    |
 | tmux                                      | terminal multiplexer            |
-| bpython                                   | better ipython                  |
 | [jq](https://github.com/stedolan/jq)      | (command line JSON)             |
 | [mcfly](https://github.com/cantino/mcfly) | fly through your shell history  |
+| lazygit                                   | CLI for git                     |
+| gitui                                     | CLI for git                     |
+| tokei                                     | count lines of code             |
+
+## Non CLI
+
+| Tool   | Task                    |
+| ------ | ----------------------- |
+| baobab | disk usage analyzer     |
+| kdiff3 | merge conflict resolver |
 
 Listed in order of preference.
 
