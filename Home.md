@@ -26,6 +26,19 @@
 | mdp                                       | presentation                    
 | tokei                                     | count lines of code             
 
+
+## Vim plugins
+
+| Plugin                         | Task
+| -------------------------------| --------------------------------
+  vimwiki                        | wiki
+  lf.vim                         | lf file browser
+  copilot                        | copilot
+  fzf                            | fuzzy finder
+  vim-gitgutter                  | git diff, git status, commit ...
+
+
+
 ## Non CLI
 
 | Tool   | Task                    |
