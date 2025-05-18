@@ -52,6 +52,8 @@ Listed in order of preference.
   - tmux: terminal multiplexer
 - editor:
   - [neovim](vim)
+- documents
+  - sc-im: CSV reader/writer
 - Shell:
   - fish: friendly interactive shell
   - zsh: z-shell terminal
