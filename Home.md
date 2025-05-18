@@ -37,9 +37,9 @@ Listed in order of preference.
 
 - [Tiling_window_manager](https://wiki.archlinux.org/index.php/Comparison_of_tiling_window_managers):
   - Linux
+    - i3wm
     - **[dwm](dwm)**
     - awseome
-    - i3wm
     - bspwm
     - sway
   - MacOs
