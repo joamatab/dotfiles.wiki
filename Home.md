@@ -2,28 +2,29 @@
 
 ## CLI
 
-| Tool                                      | Task                            |
-| ----------------------------------------- | ------------------------------- |
-| fish shell                                | shell                           |
-| [neovim](vim)                             | editor                          |
-| fd                                        | find files                      |
-| exa                                       | list files                      |
-| [ripgrep](ripgrep)                        | search in files                 |
-| [fastmod](fastmod)                        | replace in files                |
-| [lf](https://github.com/gokcehan/lf)      | terminal file browser           |
-| bat                                       | show file contents              |
-| [httpie](httpie)                          | making HTTP requests            |
-| [sd](sd)                                  | replace files                   |
-| [dust](https://github.com/bootandy/dust)  | check file sizes and disk usage |
-| [hyperfine](hyperfine)                    | benchmarking / time tools       |
-| [z](https://github.com/rupa/z)            | jump around                     |
-| mdp                                       | presentation                    |
-| tmux                                      | terminal multiplexer            |
-| [jq](https://github.com/stedolan/jq)      | (command line JSON)             |
-| [mcfly](https://github.com/cantino/mcfly) | fly through your shell history  |
-| lazygit                                   | CLI for git                     |
-| gitui                                     | CLI for git                     |
-| tokei                                     | count lines of code             |
+| Tool                                      | Task                            
+| ----------------------------------------- | ------------------------------- 
+| fish shell with oh my fish                | shell                           
+| [neovim](vim)                             | editor                          
+| fd                                        | find files                      
+| [ripgrep](ripgrep)                        | search in files                 
+| [fastmod](fastmod)                        | replace in files                
+| [lf](https://github.com/gokcehan/lf)      | terminal file browser           
+| zoxyde                                    | faster cd command
+| exa                                       | list files (better ls)          
+| bat                                       | show file contents  (better less)
+| fzf                                       | fuzzy finder
+| [httpie](httpie)                          | making HTTP requests            
+| [sd](sd)                                  | replace files                   
+| [dust](https://github.com/bootandy/dust)  | check file sizes and disk usage 
+| [hyperfine](hyperfine)                    | benchmarking / time tools       
+| tmux                                      | terminal multiplexer            
+| [jq](https://github.com/stedolan/jq)      | (command line JSON)             
+| [mcfly](https://github.com/cantino/mcfly) | fly through your shell history (Control R) 
+| lazygit                                   | CLI for git                     
+| gitui                                     | CLI for git                     
+| mdp                                       | presentation                    
+| tokei                                     | count lines of code             
 
 ## Non CLI
 
@@ -35,14 +36,18 @@
 Listed in order of preference.
 
 - [Tiling_window_manager](https://wiki.archlinux.org/index.php/Comparison_of_tiling_window_managers):
-  - **[dwm](dwm)**
-  - awseome
-  - i3wm
-  - bspwm
-  - sway
+  - Linux
+    - **[dwm](dwm)**
+    - awseome
+    - i3wm
+    - bspwm
+    - sway
+  - MacOs
+    - Yabai
 - Terminal:
-  - kitty: GPU accelerated
   - alacritty: GPU accelerated
+  - Ghostty
+  - kitty: GPU accelerated
   - [st](st)
   - tmux: terminal multiplexer
 - editor:
@@ -222,3 +227,6 @@ Awesome:
 | mod + Shift + 1..9   | send current window to a desktop                           |
 | mod +(shift+)t/y/u/i | New layouts: bstack, fibonacci, deck, centered master      |
 | mod +space           | : make selected window the master                          |
+
+
+
