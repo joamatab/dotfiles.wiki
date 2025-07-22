@@ -1,5 +1,7 @@
 # Tools I use
 
+Here is a list of tools I use on a daily basis. It is not exhaustive, but it is a good starting point for anyone looking to get started with the command line.
+
 ## CLI
 
 | Tool                                      | Task                            
@@ -14,17 +16,18 @@
 | exa                                       | list files (better ls)          
 | bat                                       | show file contents  (better less)
 | fzf                                       | fuzzy finder
+| tmux                                      | terminal multiplexer            
+| atuin                                     | history manager (like mcfly)
 | [httpie](httpie)                          | making HTTP requests            
 | [sd](sd)                                  | replace files                   
 | [dust](https://github.com/bootandy/dust)  | check file sizes and disk usage 
 | [hyperfine](hyperfine)                    | benchmarking / time tools       
-| tmux                                      | terminal multiplexer            
 | [jq](https://github.com/stedolan/jq)      | (command line JSON)             
-| [mcfly](https://github.com/cantino/mcfly) | fly through your shell history (Control R) 
 | lazygit                                   | CLI for git                     
 | gitui                                     | CLI for git                     
 | mdp                                       | presentation                    
 | tokei                                     | count lines of code             
+| [mcfly](https://github.com/cantino/mcfly) | fly through your shell history (Control R) . Move to atuin.
 
 
 ## Vim plugins
@@ -36,8 +39,6 @@
   copilot                        | copilot
   fzf                            | fuzzy finder
   vim-gitgutter                  | git diff, git status, commit ...
-
-
 
 ## Non CLI
 
@@ -242,6 +243,5 @@ Awesome:
 | mod + Shift + 1..9   | send current window to a desktop                           |
 | mod +(shift+)t/y/u/i | New layouts: bstack, fibonacci, deck, centered master      |
 | mod +space           | : make selected window the master                          |
-
 
 
