@@ -44,6 +44,7 @@ Here is a list of tools I use on a daily basis. It is not exhaustive, but it is 
 
 | Tool   | Task                    |
 | ------ | ----------------------- |
+| flameshot | screenshot tool          |
 | baobab | disk usage analyzer     |
 | kdiff3 | merge conflict resolver |
 
