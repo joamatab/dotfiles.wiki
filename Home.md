@@ -7,27 +7,41 @@ Here is a list of tools I use on a daily basis. It is not exhaustive, but it is 
 | Tool                                      | Task                            
 | ----------------------------------------- | ------------------------------- 
 | fish shell with oh my fish                | shell                           
-| [neovim](vim)                             | editor                          
+| [neovim](vim)                             | text editor                          
 | fd                                        | find files                      
 | [ripgrep](ripgrep)                        | search in files                 
-| [fastmod](fastmod)                        | replace in files                
+| [fastmod](fastmod)                        | search and replace text in files                
 | [lf](https://github.com/gokcehan/lf)      | terminal file browser           
-| zoxyde                                    | faster cd command
+| zoxyde                                    | faster cd command, z jumps to frequently used dirs 
 | exa                                       | list files (better ls)          
 | bat                                       | show file contents  (better less)
 | fzf                                       | fuzzy finder
 | tmux                                      | terminal multiplexer            
 | atuin                                     | history manager (like mcfly)
-| [httpie](httpie)                          | making HTTP requests            
-| [sd](sd)                                  | replace files                   
 | [dust](https://github.com/bootandy/dust)  | check file sizes and disk usage 
-| [hyperfine](hyperfine)                    | benchmarking / time tools       
+
+
+| Tool                                      | Task                            
+| ----------------------------------------- | ------------------------------- 
+| [httpie](httpie)                          | making HTTP requests            
+| [hyperfine](hyperfine)                    | CLI benchmarking / time tools       
 | [jq](https://github.com/stedolan/jq)      | (command line JSON)             
-| lazygit                                   | CLI for git                     
 | gitui                                     | CLI for git                     
-| mdp                                       | presentation                    
+| lazygit                                   | CLI for git                     
+| mdp                                       | command line markdown presentation
 | tokei                                     | count lines of code             
 | [mcfly](https://github.com/cantino/mcfly) | fly through your shell history (Control R) . Move to atuin.
+| tldr | cheat sheets for command line tools
+| glow                                    | markdown viewer in terminal
+
+
+## Other CLI tools that I have used but replaced
+
+| Tool                                      | Task                            
+| ----------------------------------------- | ------------------------------- 
+| [sd](sd)                                  | replace files, I use fastmod instead
+| ag (the-silver-searcher) | search in files, I use ripgrep instead
+| grep                                     | search in files, I use ripgrep instead
 
 
 ## Vim plugins
