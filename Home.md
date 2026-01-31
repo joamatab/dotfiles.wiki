@@ -13,19 +13,25 @@ Here is a list of tools I use on a daily basis. It is not exhaustive, but it is 
 | [fastmod](fastmod)                        | search and replace text in files                
 | [lf](https://github.com/gokcehan/lf)      | terminal file browser           
 | zoxyde                                    | faster cd command, z jumps to frequently used dirs 
-| exa                                       | list files (better ls)          
 | bat                                       | show file contents  (better less)
 | fzf                                       | fuzzy finder
 | tmux                                      | terminal multiplexer            
 | atuin                                     | history manager (like mcfly)
 | [dust](https://github.com/bootandy/dust)  | check file sizes and disk usage 
+| bottom btm                           | system monitor (better htop)
+| aichat                                    | CLI for chatgpt
+| gh                                        | GitHub CLI   
+| eza                                       | list files (better ls)          
+| delta                                     | git diff viewer
 
+## Less frequently used CLI tools
 
 | Tool                                      | Task                            
 | ----------------------------------------- | ------------------------------- 
 | [httpie](httpie)                          | making HTTP requests            
 | [hyperfine](hyperfine)                    | CLI benchmarking / time tools       
-| [jq](https://github.com/stedolan/jq)      | (command line JSON)             
+| [jq](https://github.com/stedolan/jq)      | command line JSON processor
+| yq                                       | command line YAML processor
 | gitui                                     | CLI for git                     
 | lazygit                                   | CLI for git                     
 | mdp                                       | command line markdown presentation
@@ -42,6 +48,7 @@ Here is a list of tools I use on a daily basis. It is not exhaustive, but it is 
 | [sd](sd)                                  | replace files, I use fastmod instead
 | ag (the-silver-searcher) | search in files, I use ripgrep instead
 | grep                                     | search in files, I use ripgrep instead
+| exa                                       | list files (better ls)          
 
 
 ## Vim plugins
@@ -61,6 +68,8 @@ Here is a list of tools I use on a daily basis. It is not exhaustive, but it is 
 | flameshot | screenshot tool          |
 | baobab | disk usage analyzer     |
 | kdiff3 | merge conflict resolver |
+| tmux   | terminal multiplexer     |
+| zellij | terminal multiplexer     |
 
 Listed in order of preference.
 
