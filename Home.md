@@ -235,37 +235,90 @@ Awesome:
 
 # My shortcuts
 
-## sxhkd
+## tmux (prefix = Ctrl-a)
+
+| key                | action                          |
+| ------------------ | ------------------------------- |
+| prefix + h/j/k/l  | navigate panes (left/down/up/right) |
+| prefix + H/J/K/L  | resize pane                     |
+| prefix + >/<       | swap pane with next/previous    |
+| prefix + +         | maximize current pane           |
+| prefix + _         | split vertically                |
+| prefix + -         | split horizontally              |
+| prefix + Enter     | enter copy mode                 |
+| prefix + Tab       | last active window              |
+| prefix + BTab      | last session                    |
+| Alt + Left/Right   | navigate panes (no prefix)      |
+| Shift + Left/Right | previous/next window            |
+| Alt + H/L          | previous/next window            |
+
+## fish shell
+
+| key        | action                          |
+| ---------- | ------------------------------- |
+| Ctrl + f   | accept autosuggestion           |
+| Ctrl + w   | forward word                    |
+| Ctrl + p   | history token search backward   |
+| Ctrl + n   | history token search forward    |
+| Ctrl + c   | kill whole line                 |
+| Ctrl + b   | edit command in editor          |
+
+## fish abbreviations
+
+| abbr | command                          |
+| ---- | -------------------------------- |
+| v/n  | nvim                             |
+| e    | eza (ls with git ignore)         |
+| et   | eza --tree                       |
+| l    | lfcd (lf and cd to dir)          |
+| o    | open                             |
+| t    | trash                            |
+| q    | exit                             |
+| gs   | git status                       |
+| ga   | git add                          |
+| gc   | git commit -v                    |
+| gd   | git diff                         |
+| gl   | git pull                         |
+| gp   | git push                         |
+| glo  | git log --oneline                |
+| gco  | git checkout                     |
+| gcb  | git checkout -b                  |
+| sf   | source fish config               |
+| cc   | claude                           |
+| ww   | open vimwiki                     |
+| se   | source .venv/bin/activate.fish   |
+
+## AeroSpace window manager (macOS)
+
+| key                    | action                                |
+| ---------------------- | ------------------------------------- |
+| alt + enter            | new terminal                          |
+| alt + h/j/k/l         | focus left/down/up/right              |
+| alt + shift + h/j/k/l | move window left/down/up/right        |
+| alt + f                | toggle fullscreen                     |
+| alt + shift + space    | toggle floating/tiling                |
+| alt + 1..9/0           | go to workspace 1..9/10               |
+| alt + shift + 1..9/0   | move window to workspace 1..9/10      |
+| alt + q                | close window                          |
+| alt + tab              | workspace back and forth              |
+| alt + e                | toggle tiles horizontal/vertical      |
+| alt + s                | layout stacking (v_accordion)         |
+| alt + w                | layout tabbed (h_accordion)           |
+| alt + r                | enter resize mode (then h/j/k/l)     |
+| alt + m                | move workspace to prev monitor        |
+| alt + ,/.              | focus prev/next monitor               |
+| alt + shift + ,/.      | move window to prev/next monitor      |
+| alt + shift + c        | reload config                         |
+
+## sxhkd (Linux)
 
 | key       | action                   |
 | --------- | ------------------------ |
-| mod + X   | lock screen window       |
-| mod + d   | rofi launcher            |
-| mod + D   | dmenu                    |
-| mod + y   | calendar                 |
-| mod + n   | newsboat                 |
-| mod + m   | \$MUSIC                  |
-| mod + e   | firefox                  |
-| mod + w   | google-chrome            |
-| mod + -/+ | increase/decrease volume |
-| mod + M   | mute toggle              |
-
-## DWM window manager
-
-| key                  | action                                                     |
-| -------------------- | ---------------------------------------------------------- |
-| mod + enter          | new terminal                                               |
-| mod + j/k            | move to last/next used window                              |
-| mod + J/K            | move master window to the position of the last/next window |
-| mod + h/l            | change width of master window                              |
-| mod + a              | toggle gaps                                                |
-| mod + b              | toggle status bar                                          |
-| mod + f              | toggle full-screen                                         |
-| mod + Shift + Space  | make current selected window float                         |
-| mod + s              | make current selected window sticky (follows you around)   |
-| mod + 1..9           | go to a workspace                                          |
-| mod + Shift + 1..9   | send current window to a desktop                           |
-| mod +(shift+)t/y/u/i | New layouts: bstack, fibonacci, deck, centered master      |
-| mod +space           | : make selected window the master                          |
+| super + c         | clipmenu                 |
+| super + grave      | dmenu unicode            |
+| super + -/+       | decrease/increase volume |
+| super + shift + m | mute toggle              |
+| Print             | flameshot screenshot     |
+| shift + Print     | maim full screenshot     |
 
 
