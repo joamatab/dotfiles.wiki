@@ -58,8 +58,18 @@ Here is a list of tools I use on a daily basis. It is not exhaustive, but it is 
   vimwiki                        | wiki
   lf.vim                         | lf file browser
   copilot                        | copilot
-  fzf                            | fuzzy finder
+  codecompanion                  | AI chat
+  fzf / telescope               | fuzzy finder
   vim-gitgutter                  | git diff, git status, commit ...
+  coc.nvim                       | autocomplete (pyright, ruff)
+  vim-surround                   | surround text objects
+  vim-commentary                 | comment code (gcc)
+  vim-sneak                      | jump to any 2-char match
+  ale                            | linting (ruff)
+  vim-fugitive                   | git integration
+  undotree                       | visual undo history
+  img-clip.nvim                  | paste images from clipboard
+  vim-test                       | run tests
 
 ## Non CLI
 
@@ -234,6 +244,124 @@ Awesome:
   - https://github.com/LukeSmithxyz/voidrice
 
 # My shortcuts
+
+## neovim (leader = ')
+
+### General
+
+| key              | action                          |
+| ---------------- | ------------------------------- |
+| jj               | escape insert mode              |
+| space            | toggle fold                     |
+| S                | search and replace all          |
+| Ctrl + s         | save file                       |
+| Ctrl + h/j/k/l   | navigate splits                 |
+| Ctrl + p         | paste from clipboard            |
+| Ctrl + y (visual) | copy to clipboard              |
+| Y                | yank to end of line             |
+| //               | search lines in buffer (fzf)    |
+| ??               | ripgrep search (fzf)            |
+| cc               | command palette (fzf)           |
+| < / > (visual)   | indent and reselect             |
+| - (visual)       | replace spaces with underscores |
+
+### Leader shortcuts
+
+| key         | action                          |
+| ----------- | ------------------------------- |
+| 'w          | save all                        |
+| 'q          | quit                            |
+| 'z          | save all and quit               |
+| 'f / 'o     | fzf files                       |
+| 'b          | fzf buffers                     |
+| 'j          | fzf history                     |
+| 't          | new tab                         |
+| 'T          | open terminal                   |
+| '- / '_     | vsplit / hsplit                  |
+| 'l          | lf file browser                 |
+| 'N          | NERDTree toggle                 |
+| 'n          | toggle relative numbers         |
+| 'u          | undotree toggle                 |
+| 'v          | paste image (img-clip)          |
+| 'a          | autoformat                      |
+| 'y          | tagbar toggle                   |
+| 'k          | close buffer                    |
+| 'p / '"     | previous buffer                 |
+| ''          | next buffer                     |
+| 'S          | replace word under cursor       |
+| '/          | CtrlSF regex search             |
+| 'c / 'C     | CtrlSF focus / toggle           |
+| 'id         | insert date                     |
+| '1          | run file in ipython             |
+| '2          | compile and run                 |
+
+### Git (leader)
+
+| key         | action                          |
+| ----------- | ------------------------------- |
+| 'g          | git status (fugitive)           |
+| 'ga / 'gw   | git add (stage file)            |
+| 'gc         | git commit -va                  |
+| 'gd         | git diff split                  |
+| 'gp         | git push                        |
+| 'gb         | git blame                       |
+| 'gf / 'gj   | diffget //2 or //3 (merge)      |
+
+### Code navigation (CoC)
+
+| key         | action                          |
+| ----------- | ------------------------------- |
+| gd          | go to definition                |
+| 'd          | go to definition                |
+| 'D          | go to declaration               |
+| 'r          | rename symbol                   |
+| 'R          | refactor                        |
+| 'ch         | hover documentation             |
+| 'cf         | code action                     |
+| 'ca         | quick fix                       |
+| 'cl         | diagnostics list                |
+| 'cp         | copilot                         |
+| 'h          | toggle inlay hints              |
+| [c / ]c     | prev/next diagnostic            |
+| Ctrl + j    | accept copilot suggestion       |
+
+### Telescope
+
+| key         | action                          |
+| ----------- | ------------------------------- |
+| 'ff         | find files                      |
+| 'fg         | live grep                       |
+| 'fb         | buffers                         |
+| 'fh         | help tags                       |
+
+### Testing
+
+| key         | action                          |
+| ----------- | ------------------------------- |
+| 'tn         | test nearest                    |
+| 'tf         | test file                       |
+| 'ts         | test suite                      |
+
+### Spell check
+
+| key         | action                          |
+| ----------- | ------------------------------- |
+| 'ss         | toggle spell check              |
+| 'sn / 'sp   | next / prev misspelling         |
+| 'sa         | add word to dictionary          |
+| 'sf         | suggest fix                     |
+
+### Markdown folding
+
+| key         | action                          |
+| ----------- | ------------------------------- |
+| Enter       | toggle fold under cursor        |
+| zj          | fold all headings level 1+      |
+| zk          | fold all headings level 2+      |
+| zl          | fold all headings level 3+      |
+| z;          | fold all headings level 4+      |
+| zu          | unfold all                      |
+| zi          | fold heading above cursor       |
 
 ## tmux (prefix = Ctrl-a)
 
