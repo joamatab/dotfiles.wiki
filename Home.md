@@ -450,3 +450,9 @@ Awesome:
 | shift + Print     | maim full screenshot     |
 
 
+## Firefox extensions
+
+- [vimium](https://addons.mozilla.org/en-US/firefox/addon/vimium-ff/) - keyboard navigation
+- [Tridactyl](https://addons.mozilla.org/en-US/firefox/addon/tridactyl-vim/) - vim keybindings for firefox
+- [dark reader](https://addons.mozilla.org/en-US/firefox/addon/darkreader/) - dark mode for websites
+- [ublock origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) - ad blocker
